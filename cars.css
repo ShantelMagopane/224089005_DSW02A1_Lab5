@@ -1,0 +1,38 @@
+*{
+   background-color: aliceblue;
+   
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+}
+h1{
+    border: 2px solid black;
+    padding: 5px;
+
+}
+#p1{
+    border: 1px solid black;
+}
+#car-img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 10px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+#guess-ui{
+    font-size: larger;
+
+}
+#guess-btn{
+    border: 2px solid black;
+    border-radius: 2px;
+    padding: 5px;
+}
+#make-list{
+    padding: 5px;
+}

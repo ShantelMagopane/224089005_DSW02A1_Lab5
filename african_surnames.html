@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style_africansurnames.css">
+</head>
+<body>
+    <h1>Mr. Surname Blender</h1>
+
+<div>
+    <span>Surname:</span>
+    <input id="surname" type="text" size="20" />
+</div>
+
+<div>
+    <span>Font:</span>
+    <select id="font">
+        <option>Arial</option>
+        <option>Comic Sans MS</option>
+        <option>Times New Roman</option>
+        <option>Verdana</option>
+    </select>
+    </div>
+
+    <div>
+        <span>Position:</span>
+        <input id="sequential" name="pos" type="radio" value="seq" checked />Sequential
+        <input id="random" name="pos" type="radio" value="rand" />Random
+        <input id="reverse" name="pos" type="radio" value="rev" />Reverse
+    </div>
+
+    <hr>
+
+    <div>
+    <span>Text Color:</span>
+    <select id="colorSelect">
+        <option>Black</option>
+        <option>Red</option>
+        <option>Blue</option>
+        <option>Green</option>
+    </select>
+
+    <input type="color" id="colorPicker">
+    </div>
+    <div>
+        <span>Font Size:</span>
+        <input id="fontSizeInput" type="number" value="16" placeholder="font size">
+    </div>
+    <div>
+        <span>Letter Spacing:</span>
+        <input type="range" id="spacingSlider" min="0" max="20" value="5">
+    </div>
+    <div>
+        <span>Letter Size:</span>
+        <input type="range" id="sizeSlider" min="10" max="60" value="20">
+    </div>
+    <br>
+    <button id="blend-btn"> Blend Now</button>
+    <div id="output">
+        
+    </div>
+    <script src="african_surnames.js"></script>
+    
+</body>
+</html>
